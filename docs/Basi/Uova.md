@@ -3,7 +3,7 @@ title: "Uova"
 description: "Guida a Uova: informazioni pratiche, indicazioni e consigli da consultare in cucina."
 author: "Daniela e Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-11-08"
+date_modified: "2026-11-29"
 schema_type: "Article"
 image: "images/uovo-sodo.jpeg"
 image_alt: "Uovo barzotto tagliato a metà, con il tuorlo arancione, in una ciotola di ramen"
@@ -36,4 +36,4 @@ comments: "true"
 
 ## 💡 Consigli
 
-Per le uova sode, per fermare la cottura e facilitare la rimozione della buccia, si possono immergere in acqua molto fretta subito dopo la cottura. Se si raffreddano le uova dopo la cottura, aggiungere un minuto.
+Per fermare la cottura e facilitare la rimozione della buccia, si possono immergere le uova in acqua molto fredda subito dopo la cottura. In questo caso aggiungere un minuto ai tempi della tabella (per le sode, 9 minuti da quando l'acqua bolle).
