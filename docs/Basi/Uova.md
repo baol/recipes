@@ -25,15 +25,17 @@ comments: "true"
 
 1. Immergere le uova nell'acqua bollente con cautela
 
-| Modo       | Tempo      |
-| ---------- | ---------- |
-| Alla coque | 3-4 minuti |
-| Barzotte   | 5-6 minuti |
-| Sode       | 7-8 minuti |
-| In camicia | 3-4        |
+| Modo                 | Tempo      |
+| -------------------- | ---------- |
+| Alla coque           | 3-4 minuti |
+| Barzotte             | 5-6 minuti |
+| Sode                 | 8 minuti   |
+| In camicia[^camicia] | 3-4 minuti |
 
 2. Rimuovere le uova dall'acqua calda e lasciare raffreddare.
 
 ## 💡 Consigli
 
 Per fermare la cottura e facilitare la rimozione della buccia, si possono immergere le uova in acqua molto fredda subito dopo la cottura. In questo caso aggiungere un minuto ai tempi della tabella (per le sode, 9 minuti).
+
+[^camicia]: Uova in camicia: rompere l'uovo in una tazzina. Portare l'acqua a fuoco basso, appena sotto il bollore (con un cucchiaio di aceto, a piacere), creare un vortice con un cucchiaio e farci scivolare l'uovo al centro. Cuocere 3-4 minuti e scolare con una schiumarola.
