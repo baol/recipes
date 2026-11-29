@@ -36,4 +36,4 @@ comments: "true"
 
 ## 💡 Consigli
 
-Per fermare la cottura e facilitare la rimozione della buccia, si possono immergere le uova in acqua molto fredda subito dopo la cottura. In questo caso aggiungere un minuto ai tempi della tabella (per le sode, 9 minuti da quando l'acqua bolle).
+Per fermare la cottura e facilitare la rimozione della buccia, si possono immergere le uova in acqua molto fredda subito dopo la cottura. In questo caso aggiungere un minuto ai tempi della tabella (per le sode, 9 minuti).
