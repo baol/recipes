@@ -37,7 +37,7 @@ cucina_abbinamenti:
 2. Sfumare con mezzo bicchiere di vino bianco.
 3. Poi metterlo da parte in un piatto.
 4. Nella stessa padella una cipolla, una costa di sedano, una carota. Batutto fine, soffriggere a fuoco dolce in olio abbondante per 10’.
-5. Poi rimettere la carne e anche il pomodoro (una bottiglia da 66).
+5. Poi rimettere la carne e anche il pomodoro (una bottiglia da 66). Salare e pepare.
 6. E cuocere scoperto un’oretta almeno a fuoco basso (deve "pippiare"). È pronto quando il pomodoro ha il colore giusto: un po' più scuro del fresco, ma non troppo.
 
 ## 💡 Consigli
