@@ -5,6 +5,8 @@ author: "Mirko Maischberger"
 date_published: "2026-12-05"
 date_modified: "2026-12-05"
 schema_type: "Recipe"
+image: "images/pasta-al-forno.jpeg"
+image_alt: "Teglia di rigatoni al forno con besciamella gratinata e dorata in superficie"
 category: "Primi"
 cuisine: "Italiana"
 cook_time: "PT50M"
@@ -15,6 +17,8 @@ tags:
   - Pasta
 comments: "true"
 ---
+
+![Teglia di rigatoni al forno con besciamella gratinata e dorata in superficie](../images/pasta-al-forno.jpeg)
 
 ## 🧾 Ingredienti
 
