@@ -28,7 +28,7 @@ comments: "true"
 ## 👩‍🍳 Preparazione
 
 1. Cuocere la pasta nell'acqua salata per 5' meno del solito (se ne vuole 12, levarla dopo 7), che poi ricuoce in forno.
-2. Condire con ragù, parmigiano grattugiato e besciamella.
-3. Mettere in una teglia con una spolverata di parmigiano sopra.
+2. Condire con ragù, parmigiano grattugiato e besciamella, tenendone da parte circa 1/5.
+3. Mettere in una teglia, coprire con la besciamella tenuta da parte e finire con una spolverata di parmigiano.
 4. Infornare a 200 gradi per 30-40'.
 5. Lasciarla riposare 10' prima di servire.
