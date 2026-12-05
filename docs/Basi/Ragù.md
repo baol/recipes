@@ -42,4 +42,4 @@ cucina_abbinamenti:
 
 ## 💡 Consigli
 
-Servire con la pasta, nelle lasagne o nella pasta al forno.
+Servire con la pasta, nelle lasagne o nella [pasta al forno](../Primi/Pasta%20al%20forno.md).

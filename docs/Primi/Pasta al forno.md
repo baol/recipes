@@ -1,0 +1,33 @@
+---
+title: "Pasta al forno"
+description: "Pasta cotta a metà, condita con ragù, besciamella e parmigiano e finita in forno a 200 gradi."
+author: "Mirko Maischberger"
+date_published: "2026-12-05"
+date_modified: "2026-12-05"
+schema_type: "Recipe"
+category: "Primi"
+cuisine: "Italiana"
+cook_time: "PT50M"
+total_time: "PT1H"
+tags:
+  - Mirko
+  - Primi
+  - Pasta
+comments: "true"
+---
+
+## 🧾 Ingredienti
+
+- 500 g di pasta
+- Sale
+- [Ragù](../Basi/Ragù.md)
+- Parmigiano grattugiato
+- [Besciamella](../Salse/Besciamella%20Bimby.md) (circa 750 ml di latte)
+
+## 👩‍🍳 Preparazione
+
+1. Cuocere la pasta nell'acqua salata per 5' meno del solito (se ne vuole 12, levarla dopo 7), che poi ricuoce in forno.
+2. Condire con ragù, parmigiano grattugiato e besciamella.
+3. Mettere in una teglia con una spolverata di parmigiano sopra.
+4. Infornare a 200 gradi per 30-40'.
+5. Lasciarla riposare 10' prima di servire.
