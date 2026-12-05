@@ -21,8 +21,8 @@ comments: "true"
 - Dose per 4 persone
 - 500 g di pasta
 - Sale
-- [Ragù](../Basi/Ragù.md)
-- Parmigiano grattugiato
+- [Ragù](../Basi/Ragù.md) (una dose per 4 persone)
+- Parmigiano grattugiato a piacere
 - [Besciamella](../Salse/Besciamella%20Bimby.md) (circa 750 ml di latte)
 
 ## 👩‍🍳 Preparazione
