@@ -18,6 +18,7 @@ comments: "true"
 
 ## 🧾 Ingredienti
 
+- Dose per 4 persone
 - 500 g di pasta
 - Sale
 - [Ragù](../Basi/Ragù.md)
