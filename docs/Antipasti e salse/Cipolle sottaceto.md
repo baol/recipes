@@ -3,11 +3,11 @@ title: "Cipolle sottaceto"
 description: "Cipolle rosse sottaceto a freddo: acqua e aceto bianco o di mele in parti uguali, pronte dopo un giorno in frigo."
 author: "Daniela e Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
 image: "images/cipolla-sottaceto.jpeg"
 image_alt: "Cipolle rosse sottaceto in un barattolo"
-category: "Basi"
+category: "Antipasti e salse"
 cuisine: "Italiana"
 tags:
   - Sottaceti

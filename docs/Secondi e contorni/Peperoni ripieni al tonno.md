@@ -3,11 +3,11 @@ title: "Peperoni ripieni al tonno"
 description: "Come preparare Peperoni ripieni al tonno: ingredienti, dosi, procedimento e consigli per la riuscita della ricetta."
 author: "Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-11-06"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
 image: "images/peperoni-ripieni-al-tonno.jpeg"
 image_alt: "Peperoni ripieni al tonno"
-category: "Secondi"
+category: "Secondi e contorni"
 cuisine: "Italiana"
 tags:
   - Peperoni

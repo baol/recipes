@@ -3,13 +3,14 @@ title: "Polenta Bimby"
 description: "Come preparare Polenta Bimby: ingredienti, dosi, procedimento e consigli per la riuscita della ricetta."
 author: "Daniela e Mirko Maischberger"
 date_published: "2026-09-26"
-date_modified: "2026-11-08"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
 image: "images/polenta-prosciutto.jpeg"
 image_alt: "Due tortini di polenta con prosciutto crudo, noci e spinaci in un piatto bianco"
-category: "Basi"
+category: "Secondi e contorni"
 cuisine: "Italiana"
 tags:
+  - Contorni
   - Basi
   - Bimby
 comments: "true"

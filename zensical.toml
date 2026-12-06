@@ -9,6 +9,24 @@ extra_javascript = ["javascripts/cucina.js", "javascripts/menu.js"]
 [project.plugins.search]
 [project.plugins.tags]
 
+# Indirizzi vecchi dopo il riordino delle sezioni: ogni vecchio indirizzo porta alla nuova pagina.
+[project.plugins.redirects.redirect_maps]
+"Basi/Cipolle sottaceto.md" = "Antipasti e salse/Cipolle sottaceto.md"
+"Basi/Farine in Germania.md" = "Note di cucina/Farine in Germania.md"
+"Basi/Polenta Bimby.md" = "Secondi e contorni/Polenta Bimby.md"
+"Basi/Purè di patate.md" = "Secondi e contorni/Purè di patate.md"
+"Basi/Sous Vide.md" = "Note di cucina/Sous Vide.md"
+"Basi/Uova.md" = "Note di cucina/Uova.md"
+"Salse/Besciamella Bimby.md" = "Basi/Besciamella Bimby.md"
+"Salse/Crostino toscano.md" = "Antipasti e salse/Crostino toscano.md"
+"Salse/Hummus.md" = "Antipasti e salse/Hummus.md"
+"Salse/Pico de Gallo.md" = "Antipasti e salse/Pico de Gallo.md"
+"Salse/Salsa Roja all'Habanero.md" = "Antipasti e salse/Salsa Roja all'Habanero.md"
+"Secondi/Curry.md" = "Secondi e contorni/Curry.md"
+"Secondi/Peperoni ripieni al tonno.md" = "Secondi e contorni/Peperoni ripieni al tonno.md"
+"Secondi/Polpette di polpo.md" = "Secondi e contorni/Polpette di polpo.md"
+"Secondi/Seppie in Zimino.md" = "Secondi e contorni/Seppie in Zimino.md"
+
 [project.theme]
 name = "material"
 favicon = "images/favicon.png"

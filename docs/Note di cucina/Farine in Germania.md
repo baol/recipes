@@ -3,12 +3,13 @@ title: "Farine in Germania"
 description: "Guida a Farine in Germania: informazioni pratiche, indicazioni e consigli da consultare in cucina."
 author: "Daniela e Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-09-26"
+date_modified: "2026-12-06"
 schema_type: "Article"
 image: "images/farine.jpeg"
 image_alt: "Farine in Germania"
-category: "Basi"
+category: "Note di cucina"
 tags:
+  - Note di cucina
   - Basi
   - Pizza
   - Dolci

@@ -3,11 +3,11 @@ title: "Seppie in Zimino"
 description: "Come preparare Seppie in Zimino: ingredienti, dosi, procedimento e consigli per la riuscita della ricetta."
 author: "Daniela e Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-11-06"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
 image: "images/seppie-in-zimino-destrutturate.jpeg"
 image_alt: "Seppie in Zimino"
-category: "Secondi"
+category: "Secondi e contorni"
 cuisine: "Italiana"
 tags:
   - Secondi
