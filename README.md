@@ -54,6 +54,9 @@ checklist in the pull request template.
 Recipe categories are represented by directories rather than a manually
 maintained navigation list. This keeps the site structure aligned with the
 Obsidian vault and lets the site generator derive navigation from the files.
+Only the order of the sections is fixed by hand, in `docs/.nav.yml`; recipes
+inside a section stay in alphabetical order. A new section folder must be added
+there, and `tests/test_nav.py` fails until it is.
 
 A page's address follows its folder, so moving or renaming a page changes its
 URL. When you do, add the old path to `[project.plugins.redirects.redirect_maps]`
