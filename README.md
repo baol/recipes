@@ -34,24 +34,31 @@ checklist in the pull request template.
 
 ## Repository structure
 
-| Path                  | Purpose                                                     |
-| --------------------- | ----------------------------------------------------------- |
-| `docs/`               | Website source and home page                                |
-| `docs/Basi/`          | Preparations and reference notes used by other recipes      |
-| `docs/Dolci/`         | Desserts and sweet baking                                   |
-| `docs/Pane e pizza/`  | Bread, buns, focaccia, and pizza                            |
-| `docs/Primi/`         | Pasta, rice, soups, and other first courses                 |
-| `docs/Salse/`         | Sauces and condiments                                       |
-| `docs/Secondi/`       | Main courses                                                |
-| `docs/images/`        | Shared recipe and site images                               |
-| `Templates/Recipe.md` | Starting point for a new recipe                             |
-| `overrides/`          | Theme templates, including comments and the custom 404 page |
-| `zensical.toml`       | Site metadata, Material theme, search, tags, and analytics  |
-| `.github/workflows/`  | Pull-request checks and deployment automation               |
+| Path                          | Purpose                                                                |
+| ----------------------------- | ---------------------------------------------------------------------- |
+| `docs/`                       | Website source and home page                                           |
+| `docs/Antipasti e salse/`     | Starters, spreads and sauces served at the table                       |
+| `docs/Basi/`                  | Preparations used by other recipes (ragù, besciamella, doughs, creams) |
+| `docs/Cocktails & Mocktails/` | Drinks, with and without alcohol                                       |
+| `docs/Dolci/`                 | Desserts and sweet baking                                              |
+| `docs/Note di cucina/`        | Reference notes and techniques, not recipes (`Article`)                |
+| `docs/Pane e pizza/`          | Bread, buns, focaccia, and pizza                                       |
+| `docs/Primi/`                 | Pasta, rice, soups, and other first courses                            |
+| `docs/Secondi e contorni/`    | Main courses and side dishes                                           |
+| `docs/images/`                | Shared recipe and site images                                          |
+| `Templates/Recipe.md`         | Starting point for a new recipe                                        |
+| `overrides/`                  | Theme templates, including comments and the custom 404 page            |
+| `zensical.toml`               | Site metadata, Material theme, search, tags, and analytics             |
+| `.github/workflows/`          | Pull-request checks and deployment automation                          |
 
 Recipe categories are represented by directories rather than a manually
 maintained navigation list. This keeps the site structure aligned with the
 Obsidian vault and lets the site generator derive navigation from the files.
+
+A page's address follows its folder, so moving or renaming a page changes its
+URL. When you do, add the old path to `[project.plugins.redirects.redirect_maps]`
+in `zensical.toml`, so old links and search results still reach the page. Also
+update the page's `category` and give it the tag of its new section.
 
 ## Add or edit a recipe
 

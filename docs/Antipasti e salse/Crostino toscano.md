@@ -3,11 +3,11 @@ title: "Crostino toscano"
 description: "Paté di fegatini con acciughe, cipolla, aglio e salvia da spalmare sul pane tostato."
 author: "Manu"
 date_published: "2026-10-31"
-date_modified: "2026-10-31"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
 image: "images/crostino-toscano.jpeg"
 image_alt: "Fetta di pane tostato ricoperta di paté di fegatini scuro e granuloso su un piatto bianco"
-category: "Salse"
+category: "Antipasti e salse"
 cuisine: "Toscana"
 tags:
   - Manu

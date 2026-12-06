@@ -3,12 +3,13 @@ title: "Uova"
 description: "Guida a Uova: informazioni pratiche, indicazioni e consigli da consultare in cucina."
 author: "Daniela e Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-11-29"
+date_modified: "2026-12-06"
 schema_type: "Article"
 image: "images/uovo-sodo.jpeg"
 image_alt: "Uovo barzotto tagliato a metà, con il tuorlo arancione, in una ciotola di ramen"
-category: "Basi"
+category: "Note di cucina"
 tags:
+  - Note di cucina
   - Uova
   - Basi
 comments: "true"

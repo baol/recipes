@@ -19,7 +19,7 @@ Potete scriverci a `mirko (at) maischberger.it`
 
 - [Pasta all’uovo](Basi/Pasta%20all'uovo.md)
 - [Pizza](Pane%20e%20pizza/Pizza.md)
-- [Curry di pollo con il Bimby](Secondi/Curry.md)
+- [Curry di pollo con il Bimby](Secondi%20e%20contorni/Curry.md)
 - [Torta di mele](Dolci/Torta%20di%20Mele.md)
 
 ## Intelligenza artificiale e autenticità delle foto

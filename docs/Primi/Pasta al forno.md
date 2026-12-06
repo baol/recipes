@@ -3,7 +3,7 @@ title: "Pasta al forno"
 description: "Pasta cotta a metà, condita con ragù, besciamella e parmigiano e finita in forno a 200 gradi."
 author: "Mirko Maischberger"
 date_published: "2026-12-05"
-date_modified: "2026-12-05"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
 image: "images/pasta-al-forno.jpeg"
 image_alt: "Teglia di rigatoni al forno con besciamella gratinata e dorata in superficie"
@@ -27,7 +27,7 @@ comments: "true"
 - Sale
 - [Ragù](../Basi/Ragù.md) (una dose per 4 persone)
 - Parmigiano grattugiato a piacere
-- [Besciamella](../Salse/Besciamella%20Bimby.md) (circa 750 ml di latte)
+- [Besciamella](../Basi/Besciamella%20Bimby.md) (circa 750 ml di latte)
 
 ## 👩‍🍳 Preparazione
 

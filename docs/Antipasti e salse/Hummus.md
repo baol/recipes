@@ -3,9 +3,9 @@ title: "Hummus"
 description: "Come preparare Hummus: ingredienti, dosi, procedimento e consigli per la riuscita della ricetta."
 author: "Daniela e Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-11-06"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
-category: "Salse"
+category: "Antipasti e salse"
 cuisine: "Mediorientale"
 tags:
   - Creme

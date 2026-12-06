@@ -3,13 +3,14 @@ title: "Polpette di polpo"
 description: "Come preparare Polpette di polpo: ingredienti, dosi, procedimento e consigli per la riuscita della ricetta."
 author: "Daniela e Mirko Maischberger"
 date_published: "2025-11-24"
-date_modified: "2026-11-06"
+date_modified: "2026-12-06"
 schema_type: "Recipe"
 image: "images/polpette-di-polpo.jpeg"
 image_alt: "Polpette di polpo"
-category: "Secondi"
+category: "Secondi e contorni"
 cuisine: "Italiana"
 tags:
+  - Secondi
   - Pesce
   - Polpo
   - Salento
