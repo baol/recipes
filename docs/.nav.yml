@@ -1,0 +1,13 @@
+# Ordine delle sezioni nel menu: come un pranzo, poi la dispensa e le note.
+# Le ricette dentro ogni sezione restano in ordine alfabetico, da sole.
+# Ogni nuova cartella va aggiunta qui: tests/test_nav.py lo controlla.
+nav:
+  - index.md
+  - Antipasti e salse
+  - Primi
+  - Secondi e contorni
+  - Dolci
+  - Pane e pizza
+  - Cocktails & Mocktails
+  - Basi
+  - Note di cucina

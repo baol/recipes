@@ -8,6 +8,7 @@ extra_javascript = ["javascripts/cucina.js", "javascripts/menu.js"]
 
 [project.plugins.search]
 [project.plugins.tags]
+[project.plugins.awesome-nav]
 
 # Indirizzi vecchi dopo il riordino delle sezioni: ogni vecchio indirizzo porta alla nuova pagina.
 [project.plugins.redirects.redirect_maps]
