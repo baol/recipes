@@ -37,10 +37,9 @@ comments: "true"
 4. Stenderli su uno strofinaccio steso sul piano e asciugarli tamponando sopra con un altro strofinaccio.
 5. Coprire il fondo della teglia con un velo di ragù.
 6. Fare uno strato di sfoglia (circa 4 quadratoni), poi besciamella, ragù e una spolverata di parmigiano.
-7. Ripetere fino ad avere 3 o 4 strati.
-8. Chiudere con un ultimo strato di sfoglia, coperto di besciamella, poco ragù e parmigiano.
-9. Infornare a 200 gradi per 30-40', con il vapore se il forno lo ha.
-10. Lasciarla riposare 10' prima di tagliarla.
+7. Ripetere fino ad avere 3 o 4 strati in tutto. Nell'ultimo, in cima, mettere sulla sfoglia besciamella, poco ragù e parmigiano.
+8. Infornare a 200 gradi per 30-40', con il vapore se il forno lo ha.
+9. Lasciarla riposare 10' prima di tagliarla.
 
 ## 💡 Consigli
 
