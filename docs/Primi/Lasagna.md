@@ -35,7 +35,7 @@ comments: "true"
 2. Cuocere la sfoglia in acqua bollente salata per 2', due o tre rettangoli alla volta, senza olio.
 3. Scolarli e immergerli subito in una teglia di acqua fredda.
 4. Stenderli su uno strofinaccio steso sul piano e asciugarli tamponando sopra con un altro strofinaccio.
-5. Coprire con un velo di ragù il fondo di una teglia di circa 30×25 cm, o poco più grande.
+5. Coprire con un velo di ragù il fondo di una teglia di circa 30×25 cm, o poco più grande: è la misura indicativa per 3 uova di sfoglia, con più sfoglia serve una teglia più grande.
 6. Fare uno strato di sfoglia (3 o 4 rettangoli, un po' sovrapposti), poi besciamella, ragù e una spolverata di parmigiano.
 7. Ripetere fino ad avere 3 o 4 strati in tutto. Nell'ultimo, in cima, mettere sulla sfoglia besciamella, poco ragù e parmigiano.
 8. Infornare a 200 gradi per 30-40', con il vapore se il forno lo ha.
