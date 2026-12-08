@@ -71,10 +71,12 @@ update the page's `category` and give it the tag of its new section.
    `comments: "true"` enabled when comments should appear on the page.
 3. Replace the placeholder image, introduction, ingredients, preparation, and
    tips.
-4. Put images in `docs/images/` and link them relative to the recipe—for example,
+4. Set `date_modified` to today's date whenever you change a recipe, even for a
+   one-line fix; CI fails otherwise (see below).
+5. Put images in `docs/images/` and link them relative to the recipe—for example,
    `![](../images/my-recipe.jpeg)`.
-5. Preview the site and run the formatting check before opening a pull request.
-6. Open every changed page in the local preview at phone width and check it by
+6. Preview the site and run the formatting check before opening a pull request.
+7. Open every changed page in the local preview at phone width and check it by
    hand (see the checklist in the pull request template).
 
 Conventions checked automatically by `tests/test_recipe_conventions.py`:
@@ -88,7 +90,8 @@ Conventions checked automatically by `tests/test_recipe_conventions.py`:
 - Links have no space between `]` and `(`.
 - `date_modified` is not older than the last commit that changed the file. It
   feeds `dateModified` and the sitemap's `lastmod`, which tell Google what to
-  re-read.
+  re-read. The test is skipped in a shallow clone, so run
+  `git fetch --unshallow` before trusting a local pass.
 
 ### Cooking view
 
