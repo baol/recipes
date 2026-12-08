@@ -27,12 +27,13 @@ comments: "true"
 - Sale
 - [Ragù](../Basi/Ragù.md) (una dose per 4 persone)
 - Parmigiano grattugiato a piacere
+- Olio extravergine d'oliva e pangrattato per la teglia
 - [Besciamella](../Basi/Besciamella%20Bimby.md) (circa 750 ml di latte)
 
 ## 👩‍🍳 Preparazione
 
 1. Cuocere la pasta nell'acqua salata per 5' meno del solito (se ne vuole 12, levarla dopo 7), che poi ricuoce in forno.
 2. Condire con ragù, parmigiano grattugiato e besciamella, tenendone da parte circa 1/5.
-3. Mettere in una teglia, coprire con la besciamella tenuta da parte e finire con una spolverata di parmigiano.
+3. Ungere la teglia con olio d'oliva e cospargerla di pangrattato, poi versarci la pasta, coprire con la besciamella tenuta da parte e finire con una spolverata di parmigiano.
 4. Infornare a 200 gradi per 30-40'.
 5. Lasciarla riposare 10' prima di servire.
