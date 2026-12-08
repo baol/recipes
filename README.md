@@ -74,7 +74,9 @@ update the page's `category` and give it the tag of its new section.
 4. Set `date_modified` to today's date whenever you change a recipe, even for a
    one-line fix; CI fails otherwise (see below).
 5. Put images in `docs/images/` and link them relative to the recipe—for example,
-   `![](../images/my-recipe.jpeg)`.
+   `![](../images/my-recipe.jpeg)`. Photos are original shots, not cut-outs
+   or edited backgrounds, cropped square to 1500×1500 and saved as JPEG
+   (`.jpeg`).
 6. Preview the site and run the formatting check before opening a pull request.
 7. Open every changed page in the local preview at phone width and check it by
    hand (see the checklist in the pull request template).
