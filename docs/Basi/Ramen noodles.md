@@ -30,7 +30,7 @@ Adattato da https://www.mountainfeed.com/blogs/learn/diy-ramen-noodles
 
 - Dose per 4 persone
 - 250 g Farina 0 (più quella per spolverare)
-- 1 cucchiaino Kansui liquido (o 2 cucchiaini di bicarbonato cotto)
+- Kansui liquido, nella dose indicata sulla confezione (o 2 cucchiaini di bicarbonato cotto)
 - 120 ml Acqua tiepida (più un po' se serve)
 
 ## 👩‍🍳 Preparazione
