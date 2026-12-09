@@ -61,6 +61,8 @@ In alternativa alla Imperia (passi 9-13) si può usare il
 [torchio](Pasta%20al%20torchio.md) della Kenwood con la trafila per spaghettoni.
 In questo caso l'impasto va nel torchio stracciato a pezzetti a mano.
 
-Il bicarbonato cotto è molto più alcalino di quello normale: può irritare la
-pelle sensibile e, essendo finissimo, si solleva facilmente. Maneggiarlo con i
-guanti, senza respirarne la polvere, e tenerlo lontano dai bambini.
+Il bicarbonato cotto (carbonato di sodio) è molto più alcalino di quello
+normale: irrita gli occhi e, essendo finissimo, si solleva facilmente.
+Maneggiarlo con i guanti, senza respirarne la polvere, e tenerlo lontano dai
+bambini. Cautele, primo soccorso e norme sono nella nota sul
+[carbonato di sodio](../Note%20di%20cucina/Carbonato%20di%20sodio.md).
