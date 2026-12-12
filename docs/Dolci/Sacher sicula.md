@@ -5,6 +5,8 @@ author: "Daniela e Mirko Maischberger"
 date_published: "2026-12-12"
 date_modified: "2026-12-12"
 schema_type: "Recipe"
+image: "images/sacher-sicula.jpeg"
+image_alt: "Sacher sicula glassata al cioccolato con fette di arancia essiccata e candeline di compleanno"
 category: "Dolci"
 cuisine: "Italiana"
 tags:
@@ -13,6 +15,8 @@ tags:
   - Torte
 comments: "true"
 ---
+
+![Sacher sicula glassata al cioccolato con fette di arancia essiccata e candeline di compleanno](../images/sacher-sicula.jpeg)
 
 ## 🧾 Ingredienti
 
