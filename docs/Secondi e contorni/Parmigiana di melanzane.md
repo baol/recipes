@@ -5,6 +5,8 @@ author: "Daniela e Mirko Maischberger"
 date_published: "2026-12-12"
 date_modified: "2026-12-12"
 schema_type: "Recipe"
+image: "images/parmigiana-di-melanzane.jpeg"
+image_alt: "Porzione di parmigiana di melanzane nel piatto, con gli strati di melanzane, pomodoro e mozzarella"
 category: "Secondi e contorni"
 cuisine: "Italiana"
 tags:
@@ -13,6 +15,8 @@ tags:
   - Forno
 comments: "true"
 ---
+
+![Porzione di parmigiana di melanzane nel piatto, con gli strati di melanzane, pomodoro e mozzarella](../images/parmigiana-di-melanzane.jpeg)
 
 ## 🧾 Ingredienti
 
