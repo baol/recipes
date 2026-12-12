@@ -3,7 +3,7 @@ title: "Pasta e Ceci"
 description: "Come preparare Pasta e Ceci: ingredienti, dosi, procedimento e consigli per la riuscita della ricetta."
 author: "Mirko Maischberger"
 date_published: "2025-10-18"
-date_modified: "2026-11-06"
+date_modified: "2026-12-12"
 schema_type: "Recipe"
 image: "images/pasta-e-ceci.jpeg"
 image_alt: "Pasta e Ceci"
@@ -32,13 +32,14 @@ Nella foto presentati con tubetti freschi all'uovo (cfr. [pasta al torchio](../B
 - 1 cucchiaio Concentrato di pomodoro
 - Aglio
 - Rosmarino
+- 1 cucchiaino di Curcuma
 - Olio
 - Sale
 
 ## 👩‍🍳 Preparazione
 
 1. Rosolare aglio e rosmarino 5 minuti a fuoco basso
-2. Levare il rosmarino e aggiungere cipolla, sedano e carota a cubetti piccoli o frullati, e il concentrato di pomodoro
+2. Levare il rosmarino e aggiungere cipolla, sedano e carota a cubetti piccoli o frullati, e il concentrato di pomodoro, più un cucchiaino di curcuma
 3. Soffriggere una decina di minuti a fuoco basso
 4. Aggiungere i ceci (di cui 2 mestoli frullati con il Minipimer) con la loro acqua e aggiustare di sale
 5. Cuocere la pasta (fresca all'uovo) per qualche minuto insieme ai ceci brodosi
