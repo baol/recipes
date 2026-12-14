@@ -36,13 +36,13 @@ corpo e cremosità.
 ## 👩‍🍳 Preparazione
 
 1. **Stufa le cipolle:** affetta sottili le cipolle. Mettile in una casseruola
-   dal fondo spesso con 5 cucchiai di olio extravergine d'oliva e un pizzico di
+   dal fondo spesso con 3 cucchiai di olio extravergine d'oliva e un pizzico di
    sale, copri e lascia stufare a fuoco bassissimo per 2 ore, mescolando ogni
    tanto. Se si attaccano, aggiungi un goccio d'acqua: devono sciogliersi, non
    bruciare.
-2. **Rosola le seppie:** in una padella a parte fai rosolare le seppie tagliate
-   a listarelle e le teste a pezzetti. Sfuma con mezzo bicchiere di vino bianco
-   (2 minuti).
+2. **Rosola le seppie:** in una padella a parte fai rosolare in 2 cucchiai di
+   olio le seppie tagliate a listarelle e le teste a pezzetti. Sfuma con mezzo
+   bicchiere di vino bianco (2 minuti).
 3. **Cuoci le seppie:** abbassa la fiamma, copri e cuoci per circa 40 minuti,
    finché le seppie sono tenere quando le provi con una forchetta. Aggiungi
    acqua se il sugo si asciuga troppo.
